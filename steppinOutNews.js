@@ -1,57 +1,55 @@
 const steppinOutNews = {
-  month: "October 2026",
+  month: "November 2026",
 
   announcements: [
 
     "Hi Dancers!",
-    "&nbsp",
-    "This month we will be learning the Wild Card Dance of the Year from Line Light Awards!",
-     "&nbsp;",
-    "Esther by Chris Jacques",
-    "&nbsp;",
-    "We will also review Fuego since we didn't get to it last month"
+    /*"&nbsp",*/
+    "This month we are only meeting one week, so we'll learn a high improver dance",
+
+    "and do some quick reviews of some previous intermediates.",
   ],
 
   scheduleUpdates: [
-    "Dates:  October 1, 15, 22, and 29",
+    "Dates:  November 5 only!",
     "Time: 4:30  (warmup) 5:00 - 6:30 PM (lesson)",
     "Where:  Community Church of Atascadero - Fellowship Hall (Behind the church)",
     "Address: 5850 Rosario Ave, Atascadero, CA 93422",
-    "Cost $10 drop-in (Cash or Venmo)"
+    "Cost $10 drop-in with Venmo or Zelle.  Cash can be used to pre-pay blocks of $50 or $100"
   ],
 
   // leave this blank if no alerts:  scheduleAlerts: []
   scheduleAlerts: [
-  "No Thursday class on October  8th"],
+  "We are only meeting November 5th this month"],
   //scheduleAlerts: [
   //],
 
+  
   featuredDances: {
     title: "Lessons this month",
 
     dances: [
-        { name: "Fuego", level: "Intermediate", music: "Fuego - Pitbull", count: "48", walls: "4", stepsheet: "https://www.copperknob.co.uk/stepsheets/178608/fuego", demo: "https://www.youtube.com/watch?v=Tg_5_KvpnlY&t=69s", tutorial: "https://www.youtube.com/watch?v=sc5S2eG_9-E", info: "" },
-        { name: "Esther", level: "Intermediate", music: "Esther - BAYNK & Tinashe", count: "32", walls: "2", stepsheet: "https://www.copperknob.co.uk/stepsheets/5D3HS34/esther", demo: "https://www.youtube.com/watch?v=kkaWwr41zmo", tutorial: "https://www.youtube.com/watch?v=P9pxeW-pTM8", info: "" },
+        { name: "Baby Blues Cha", level: "Improver", music: "baby blues - Ashley Cooke", count: "32", walls: "4", stepsheet: "https://www.copperknob.co.uk/stepsheets/N4JCBZB/baby-blues-cha", demo: "https://www.youtube.com/watch?v=AMan4ZyTnFc", tutorial: "https://www.youtube.com/watch?v=CEQlYXCQN4w", info: "" },
         ]
   },
+  
 
   warmupDances: {
     title: "Weekly Warm-Up Dances",
 
     weeks: [
       {
-        date: "October 1, 2026",
+        date: "November 5, 2026",
         dances: [
-          "American Kids",
-          "Edamame",
-          "Siempre",
-          "The Outlaw",
-          "Something in the Water",
-          "Bringing it Back",
-          "Come Dance With Me",
+          "Mamma Maria",
+          "She's a Natural",
+          "Coco Na Na",
+          "Rhumbumbumba",
+          "3 Tequila Floor",
+          "Crowded Mind",
         ]
       },
-
+/*
       {
         date: "October 15, 2026",
         dances: [
@@ -87,6 +85,7 @@ const steppinOutNews = {
           "Johnnie Walker Blues",
         ]
       }
+        */
     ]
   }
 };

@@ -10,6 +10,7 @@ const steppinOutDances = [
   { name: "Around the Fire", level: "Intermediate", music: "OLD COUNTRY BARN - James Johnston", count: "48", walls: "2", stepsheet: "https://www.copperknob.co.uk/stepsheets/RSYDMW8/around-the-fire", demo: "https://www.youtube.com/watch?v=o8uB-zNlXFA&t=91s", tutorial: "", info: "" },
 
   //--- B ---//
+  { name: "Baby Blues Cha", level: "Improver", music: "baby blues - Ashley Cooke", count: "32", walls: "4", stepsheet: "https://www.copperknob.co.uk/stepsheets/N4JCBZB/baby-blues-cha", demo: "https://www.youtube.com/watch?v=AMan4ZyTnFc", tutorial: "https://www.youtube.com/watch?v=CEQlYXCQN4w", info: "" },
   { name: "Back On Texas Time", level: "Improver", music: "Texas Time - Keith Urban", count: "32", walls: "4", stepsheet: "https://www.copperknob.co.uk/stepsheets/125274/back-on-texas-time", demo: "https://www.youtube.com/watch?v=XwFUY8RIKdM", tutorial: "https://www.youtube.com/watch?v=EKJU2WFUuWI", info: "" },
   { name: "Bad Lovers", level: "Intermediate", music: "Bad Lovers - Luke Bryan", count: "32", walls: "2", stepsheet: "https://www.copperknob.co.uk/stepsheets/189192/bad-lovers", demo: "https://www.youtube.com/watch?v=P2KDiaB6O60", tutorial: "https://www.youtube.com/watch?v=-HR1mN5LCS8&t=7s", info: "" },
   { name: "Big Energy", level: "Intermediate", music: "Big Energy (Remix) (feat. DJ Khaled) - Latto & Mariah Carey", count: "32", walls: "4", stepsheet: "https://www.copperknob.co.uk/stepsheets/564TYQ6/big-energy", demo: "", tutorial: "", info: "" },
@@ -24,6 +25,8 @@ const steppinOutDances = [
   { name: "Calum's Rise", level: "Beginner", music: "Rise - Calum Scott", count: "32", walls: "4", stepsheet: "https://www.copperknob.co.uk/stepsheets/7S8P2TH/calums-rise", demo: "https://www.youtube.com/watch?v=oN6MYHVml_8", tutorial: "", info: "" },
   { name: "Champagne Promise", level: "Beginner", music: "Champagne Promise - David Nail", count: "32", walls: "4", stepsheet: "https://www.copperknob.co.uk/stepsheets/GX42K6H/champagne-promise", demo: "", tutorial: "", info: "" },
   { name: "Choosin' Texas", level: "Improver", music: "Choosin' Texas - Ella Langley", count: "64", walls: "2", stepsheet: "https://www.copperknob.co.uk/stepsheets/203273/choosin-texas", demo: "https://www.youtube.com/watch?v=7JcZi_gTaBM&t=2s", tutorial: "https://www.youtube.com/watch?v=TV1vw51ZUKU", info: "" },
+  { name: "Coco Na Na", level: "Absolute Beginner", music: "Everything's Alright - Azteck, DJ Koko & Kurt D",count:"32", walls: "4", stepsheet: "https://www.copperknob.co.uk/stepsheets/S32H3GS/coco-na-na", demo: "https://www.youtube.com/watch?v=rOyjULwkRI0", tutorial: "https://www.youtube.com/watch?v=aqnppNrGSKk",info:""},
+
   { name: "Codigo", level: "High Beginner", music: "Codigo - George Strait", count: "32", walls: "4", stepsheet: "https://www.copperknob.co.uk/stepsheets/V5WXF2H/codigo", demo: "", tutorial: "", info: "" },
   { name: "Cold Heart", level: "Improver", music: "Cold Heart (PNAU Remix) - Elton John & Dua Lipa", count: "32", walls: "4", stepsheet: "https://www.copperknob.co.uk/stepsheets/3Y7VJLX/cold-heart", demo: "", tutorial: "", info: "" },
   { name: "Come Dance With Me", level: "Beginner", music: "Come Dance With Me - Nancy Hays", count: "32", walls: "4", stepsheet: "https://www.copperknob.co.uk/stepsheets/come-dance-with-me-ID59703.aspx", demo: "", tutorial: "", info: "" },

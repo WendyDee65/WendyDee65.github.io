@@ -64,6 +64,7 @@ const dances = [
   { name: "Chicken Walk Jive", level: "High Improver", music: "Come Back My Love - The Overtones", count: "64", walls: "4", stepsheet: "https://www.copperknob.co.uk/stepsheets/B83B4DY/chicken-walk-jive", demo: "https://www.bing.com/videos/search?FORM=VIRE&mid=BADAFE81FD1CB32851E8BADAFE81FD1CB32851E8&q=chicken+walk+jive+line+dance+video&view=detail", tutorial: "", info:"" },
   { name: "Choosin' Texas", level: "Beginner", music: "Choosin' Texas - Ella Langley", count: "24", walls: "4", stepsheet: "https://www.copperknob.co.uk/stepsheets/LRV9X25/choosin-texas", demo: "https://www.youtube.com/watch?v=ZAxhDT-XRXc", tutorial: "https://www.youtube.com/watch?v=VqUW7x1ibiU", info:"" },
   { name: "Coastin’", level: "Improver", music: "Lord of the Dance - Ronan Hardiman", count: "40", walls: "4", stepsheet: "https://www.copperknob.co.uk/stepsheets/N9J5ZSL/coastin", demo: "https://www.bing.com/videos/search?FORM=VRDGAR&mid=1CD4EF56DD122A5EF6281CD4EF56DD122A5EF628&q=coastin+line+dance+video&view=detail", tutorial: "", info:"" },
+  { name: "Coco Na Na", level: "Absolute Beginner", music: "Everything's Alright - Azteck, DJ Koko & Kurt D",count:"32", walls: "4", stepsheet: "https://www.copperknob.co.uk/stepsheets/S32H3GS/coco-na-na", demo: "https://www.youtube.com/watch?v=rOyjULwkRI0", tutorial: "https://www.youtube.com/watch?v=aqnppNrGSKk",info:""},
   { name: "Colours of the Wind", level: "Beginner", music: "Colours of the Wind - Klaus Hallen Tanz Orchester", count: "32", walls: "4", stepsheet: "https://www.copperknob.co.uk/stepsheets/X5CTD8Q/colours-of-the-wind", demo: "https://www.youtube.com/watch?v=fLtMJx-ICPE", tutorial: "", info:"" },
   { name: "Come Dance With Me", level: "Beginner", music: "Come Dance With Me - Nancy Hays", count: "32", walls: "4", stepsheet: "https://www.copperknob.co.uk/stepsheets/come-dance-with-me-ID59703.aspx", demo: "", tutorial: "", info:"" },
   { name: "Cool Whip", level: "Improver", music: "Let It Whip - Dazz Band", count: "32", walls: "4", stepsheet: "https://www.copperknob.co.uk/stepsheets/SV423NZ/cool-whip", demo: "https://www.bing.com/videos/search?FORM=VIRE&mid=BE6F5EB60495158A2AB5BE6F5EB60495158A2AB5&q=cool+whip+line+dance+video&view=detail", tutorial: "", info:"" },
@@ -256,6 +257,8 @@ const dances = [
   { name: "That Honky Tonk Highway", level: "Absolute Beginner", music: "Honky Tonk Highway - Luke Combs", count: "32", walls: "4", stepsheet: "https://www.copperknob.co.uk/stepsheets/CB8VKHC/that-honky-tonk-highway", demo: "", tutorial: "", info:"" },
   { name: "That's How I Get By", level: "Easy Improver", music: "Get By - Jelly Roll", count: "32", walls: "4", stepsheet: "https://www.copperknob.co.uk/stepsheets/6QRHR5S/thats-how-i-get-by", demo: "https://www.youtube.com/watch?v=auYd-VGYBLs", tutorial: "", info:"" },
   { name: "The Door", level: "Beginner", music: "The Door - Teddy Swims", count: "32", walls: "4", stepsheet: "https://www.copperknob.co.uk/stepsheets/YXL6CLQ/the-door", demo: "https://www.youtube.com/watch?t=52s&v=RzhkJwQNE9g", tutorial: "", info:"" },
+  { name: "The Queen", level: "Improver", music: "Tilted - Christine and the Queens", count: "32", walls: "2", stepsheet: "https://www.copperknob.co.uk/stepsheets/4PLSP25/the-queen", demo: "https://www.youtube.com/watch?v=EJwyh42nSnU", tutorial: "https://www.youtube.com/watch?v=Z8udnyl5dow", info:"" },
+
   { name: "The Wolf", level: "Improver", music: "The Wolf - The Spencer Lee Band", count: "32", walls: "4", stepsheet: "https://www.copperknob.co.uk/stepsheets/93HFRDG/the-wolf", demo: "https://www.youtube.com/watch?v=nLGSGguOvh8", tutorial: "https://www.youtube.com/watch?v=Pl4SLzkX810", info:"" },
   { name: "The Morning After", level: "Absolute Beginner", music: "The Morning After - Nathan Carter", count: "16", walls: "4", stepsheet: "https://www.copperknob.co.uk/stepsheets/7XBXF67/the-morning-after", demo: "https://www.youtube.com/watch?t=67s&v=FfFTe3M1W04", tutorial: "", info:"" },
   { name: "These Boots", level: "Beginner", music: "Honky Tonkin' About - The Reklaws & Drake Milligan", count: "32", walls: "4", stepsheet: "https://www.copperknob.co.uk/stepsheets/JD3YVPG/these-boots", demo: "https://www.youtube.com/watch?v=-xsQaxD4JLk", tutorial: "", info:"" },
@@ -276,6 +279,7 @@ const dances = [
 
   // ===== V =====
 
+ { name: "Va Va Vamos", level: "Easy Improver", music: "Va Va Vamos - DJTEXX",count:"32", walls: "4", stepsheet: "https://www.copperknob.co.uk/stepsheets/K9QSKT7/va-va-vamos", demo: "https://www.youtube.com/watch?v=b9IVeLO3nEw", tutorial: "https://www.youtube.com/watch?v=H4aKxrp2pRA",info:""},
 
   // ===== W =====
 
@@ -297,8 +301,6 @@ const dances = [
   { name: "X's & O's", level: "Beginner", music: "Ex's & Oh's - Elle King", count: "32", walls: "2", stepsheet: "https://www.copperknob.co.uk/stepsheets/RSQWW7H/xs-os", demo: "", tutorial: "", info:"" },
 
   // ===== Y =====
-
-  { name: "Your Love Amazes Me", level: "High Improver", music: "Your Love Amazes Me - Westlife", count: "28", walls: "2", stepsheet: "https://www.copperknob.co.uk/stepsheets/XNFN6K7/your-love-amazes-me", demo: "https://www.youtube.com/watch?v=OEzWa01uRxQ", tutorial: "https://www.youtube.com/watch?v=84vJthNyqqw", info:"" },
 
   // ===== Z =====
 
