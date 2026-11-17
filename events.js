@@ -4,23 +4,16 @@ const events = [
 
 
     {
-    date: "October 16, 2026 - 5:30 - 7:30 PM",
+    date: "November 27, 2026 - 5:00 - 7:00 PM",
     title: "Gone Country at the Castle - $ Free but stick around for dinner and drinks!",
     type: "Group Outing",
     location: "3090 Anderson Road, Paso Robles • Hwy 46 West",
     link: "https://theandersonpaso.com/about"
   },
-   {
-    date:  "November  9-14, 2026",
-    title: "Vegas Dance Explosion",
-    type: "Event",
-    location: "Las Vegas, NV",
-    link: "https://www.vegasdanceexplosion.com/"
-  },
-
+ 
   {
     date: "January 21-24, 2027",
-    title: "Palm Springs Winter Break",
+    title: "Palm Springs Winter Break - Sold Out",
     type: "Event",
     location: "Palm Springs, CA",
     link: "https://www.palmspringswinterbreak.com/"
@@ -57,4 +50,11 @@ const events = [
     link: "https://www.nvlinedance.com/bliss"
   },
 
+    {
+    date:  "November 8-13, 2027",
+    title: "Vegas Dance Explosion",
+    type: "Event",
+    location: "Las Vegas, NV",
+    link: "https://www.vegasdanceexplosion.com/"
+  },
 ];
