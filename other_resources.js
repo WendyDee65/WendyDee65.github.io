@@ -4,15 +4,17 @@ const resourceSections = [
     title: "Printable Resources",
     resources: [
       {
-        title: "The Anderson - Playlist 10/16/26",
+        title: "The Anderson - Playlist",
         description: "List of dances",
-        link: "Documents/TheAnderson20261016.pdf"
+        link: "Documents/TheAnderson.pdf"
       },
+      /*
           {
         title: "Blast & Brew Playlist - 8/9/26",
         description: "Line dance playlist.",
         link: "Documents/BlastAndBrewPlaylist20260809.pdf"
       },
+      */
       {
         title: "Line Dance Steps Checklist",
         description: "Track your progress",
