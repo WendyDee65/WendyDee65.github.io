@@ -4,11 +4,11 @@ const events = [
 
 
     {
-    date: "November 27, 2026 - 5:00 - 7:00 PM",
-    title: "Gone Country at the Castle - $ Free but stick around for dinner and drinks!",
+    date: "December 27, 2026 - 3:00 - 5:00 PM",
+    title: "Just Dance at Derby - $ Free, but please consider purchasing wine in appreciation for Derby's hospitality",
     type: "Group Outing",
-    location: "3090 Anderson Road, Paso Robles • Hwy 46 West",
-    link: "https://theandersonpaso.com/about"
+    location: "525 Riverside Ave, Paso Robles",
+    /*link: "https://theandersonpaso.com/about"*/
   },
  
   {
@@ -21,7 +21,7 @@ const events = [
 
     {
     date: "February, 26-27, 2027",
-    title: "Cambria Dance Line Dance Extravaganza - Details TBD",
+    title: "Cambria Dance Line Dance Extravaganza",
     type: "Event",
     location: "Cambria, CA",
     link: ""
