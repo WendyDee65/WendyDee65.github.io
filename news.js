@@ -34,7 +34,7 @@ const news = {
   
    fieldTrips: [
     {
-      title: "🍷 December Group Outing – Sunday, December 27 3 -5 PM - Derby Wine Estates",
+      title: "🍷 December Group Outing – Sunday, December 27 2 - 4 PM - Derby Wine Estates",
       description: "Let’s get together for one last dance outing before we ring in the New Year! Feel free to bring a snack to share with the group. Derby generously allows us to use their facility free of charge, so please consider purchasing some wine to show our appreciation for their hospitality.",
      /* linkText: "The Anderson",
       link: "https://theandersonpaso.com/" */

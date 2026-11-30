@@ -4,7 +4,7 @@ const events = [
 
 
     {
-    date: "December 27, 2026 - 3:00 - 5:00 PM",
+    date: "December 27, 2026 - 2:00 - 4:00 PM",
     title: "Just Dance at Derby - $ Free, but please consider purchasing wine in appreciation for Derby's hospitality",
     type: "Group Outing",
     location: "525 Riverside Ave, Paso Robles",
