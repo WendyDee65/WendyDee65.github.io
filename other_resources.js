@@ -4,9 +4,9 @@ const resourceSections = [
     title: "Printable Resources",
     resources: [
       {
-        title: "The Anderson - Playlist",
+        title: "Derby - Playlist 12/27/26",
         description: "List of dances",
-        link: "Documents/TheAnderson.pdf"
+        link: "Documents/Derby.pdf"
       },
       /*
           {
